@@ -1,0 +1,105 @@
+{
+    "settings": {
+        "wa_number": "6281234567890",
+        "map_url": "https:\/\/www.google.com\/maps\/embed?pb=!1m18!1m12!1m3!1d126907.01358999824!2d106.7593674685368!3d-6.229728025255403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x100c5e82dd4b810!2sJakarta%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+    },
+    "products": [
+        {
+            "id": 1,
+            "name": "Midnight Cold Brew",
+            "category": "Cold Brew",
+            "description": "Our signature cold brew, steeped for 24 hours, finished with a splash of premium dark chocolate syrup.",
+            "price": 55000,
+            "image": "https:\/\/images.unsplash.com\/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": 2,
+            "name": "Vanilla Velvet Latte",
+            "category": "Espresso",
+            "description": "Smooth espresso combined with velvety steamed milk and our house-made Madagascar vanilla bean syrup.",
+            "price": 48000,
+            "image": "https:\/\/images.unsplash.com\/photo-1517701550927-30cfcb64db10?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": 3,
+            "name": "Emerald Matcha Blend",
+            "category": "Frappuccino",
+            "description": "Authentic ceremonial grade matcha blended with ice, milk, and topped with delicate whipped cream.",
+            "price": 60000,
+            "image": "https:\/\/images.unsplash.com\/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": 4,
+            "name": "Caramel Cloud Macchiato",
+            "category": "Espresso",
+            "description": "Freshly pulled ristretto shots poured over frothy milk, finished with a rich caramel crosshatch.",
+            "price": 52000,
+            "image": "https:\/\/images.unsplash.com\/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": 5,
+            "name": "Gold Roast Reserve",
+            "category": "Brewed Coffee",
+            "description": "Our premium single-origin Arabica beans, precisely brewed for a bright, clean, and complex flavor profile.",
+            "price": 45000,
+            "image": "https:\/\/images.unsplash.com\/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": 6,
+            "name": "Hazelnut Truffle Mocha",
+            "category": "Espresso",
+            "description": "Decadent dark chocolate mocha infused with roasted hazelnut and crowned with chocolate curls.",
+            "price": 58000,
+            "image": "https:\/\/images.unsplash.com\/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80"
+        }
+    ],
+    "gallery": [
+        {
+            "id": 1,
+            "url": "https:\/\/images.unsplash.com\/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80",
+            "caption": "Our Main Entrance"
+        },
+        {
+            "id": 2,
+            "url": "https:\/\/images.unsplash.com\/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=600&q=80",
+            "caption": "Cozy Seating Area"
+        },
+        {
+            "id": 3,
+            "url": "https:\/\/images.unsplash.com\/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80",
+            "caption": "Espresso Machine"
+        },
+        {
+            "id": 4,
+            "url": "https:\/\/images.unsplash.com\/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=600&q=80",
+            "caption": "Outdoor Patio"
+        },
+        {
+            "id": 5,
+            "url": "https:\/\/images.unsplash.com\/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=600&q=80",
+            "caption": "Coffee Beans"
+        },
+        {
+            "id": 6,
+            "url": "https:\/\/images.unsplash.com\/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80",
+            "caption": "Barista at Work"
+        }
+    ],
+    "orders": [
+        {
+            "customer_name": "jammal",
+            "items": [
+                {
+                    "id": 3,
+                    "name": "Emerald Matcha Blend",
+                    "qty": 1,
+                    "price": 60000
+                }
+            ],
+            "total": 60000,
+            "id": 1783122451,
+            "date": "2026-07-03 23:47:31",
+            "status": "Completed"
+        }
+    ]
+}

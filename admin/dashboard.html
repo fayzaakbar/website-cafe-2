@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sip & Savor Admin</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body data-page="dashboard">
+    <nav class="admin-nav">
+        <h2>Sip & Savor Admin</h2>
+        <div>
+            <a href="../index.html" target="_blank" style="margin-right: 15px; text-decoration: none; color: var(--primary);">View Website</a>
+            <button id="btnLogout" class="btn btn-sm btn-outline">Logout</button>
+        </div>
+    </nav>
+
+    <div class="admin-content">
+        <!-- Settings Section -->
+        <div class="section-card">
+            <div class="section-header">
+                <h3>Global Settings</h3>
+                <button class="btn btn-sm" onclick="saveSettings()">Save Settings</button>
+            </div>
+            <div class="form-group">
+                <label>WhatsApp Number (Include Country Code, e.g. 62812...)</label>
+                <input type="text" id="wa_number" class="form-control">
+            </div>
+            <div class="form-group">
+                <label>Google Maps Embed URL (src attribute from iframe)</label>
+                <input type="text" id="map_url" class="form-control">
+            </div>
+        </div>
+
+        <!-- Orders Section -->
+        <div class="section-card">
+            <div class="section-header">
+                <h3>Incoming Orders</h3>
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Date</th>
+                            <th>Customer Name</th>
+                            <th>Items</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderTableBody">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Menu Section -->
+        <div class="section-card">
+            <div class="section-header">
+                <h3>Menu Items</h3>
+                <button class="btn btn-sm" onclick="openProductModal()">+ Add New Product</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="productTableBody">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Gallery Section -->
+        <div class="section-card">
+            <div class="section-header">
+                <h3>Gallery Images</h3>
+                <button class="btn btn-sm" onclick="openGalleryModal()">+ Add New Image</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Caption</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="galleryTableBody">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <h2 id="productModalTitle">Add Product</h2>
+            <form id="productForm">
+                <input type="hidden" id="prod_id">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="prod_name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <input type="text" id="prod_cat" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Price (IDR)</label>
+                    <input type="number" id="prod_price" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Image URL</label>
+                    <input type="url" id="prod_img" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="prod_desc" class="form-control" rows="3" required></textarea>
+                </div>
+                <div class="flex-end">
+                    <button type="button" class="btn btn-sm btn-outline" onclick="closeModals()">Cancel</button>
+                    <button type="submit" class="btn btn-sm">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <h2>Add Gallery Image</h2>
+            <form id="galleryForm">
+                <input type="hidden" id="gal_id">
+                <div class="form-group">
+                    <label>Image URL</label>
+                    <input type="url" id="gal_url" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Caption</label>
+                    <input type="text" id="gal_cap" class="form-control" required>
+                </div>
+                <div class="flex-end">
+                    <button type="button" class="btn btn-sm btn-outline" onclick="closeModals()">Cancel</button>
+                    <button type="submit" class="btn btn-sm">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
